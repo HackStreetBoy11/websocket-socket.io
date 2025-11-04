@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional build or dist folder (if you build frontend)
+dist/
+build/
+
+# IDE/editor configs (optional)
+.vscode/
+.idea/
+
+# Optional temporary data
+tmp/
+*.tmp
